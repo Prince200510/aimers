@@ -1,8 +1,24 @@
+@import "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap";
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 @theme {
-    --color-primary: #0bdbb6;
-    --color-primary-dark: #0d0d0d;
+    --font-sans: "Poppins", "Inter", system-ui, -apple-system, sans-serif;
+    --color-primary: #1a73e8;
+    --color-primary-dark: #0a3d62;
+    --color-accent: #f7931e;
+    --color-surface: #0b1224;
+    --color-muted: #e8eef7;
+}
+
+* {
+    font-family: var(--font-sans);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f6f8fc;
+    color: #0a172e;
 }

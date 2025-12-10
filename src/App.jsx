@@ -1,17 +1,42 @@
-import React from "react";
-import DarkModeToggle from "./DarkModeToggle"
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import WhatsAppButton from './components/WhatsAppButton'
+import Home from './pages/Home'
+import About from './pages/About'
+import Courses from './pages/Courses'
+import Results from './pages/Results'
+import Gallery from './pages/Gallery'
+import Contact from './pages/Contact'
+import Enroll from './pages/Enroll'
 
-function App() {
-  return (
-
-    <>
-      <div className="h-screen flex  flex-col justify-center items-center bg-primary dark:bg-primary-dark">
-       <DarkModeToggle/>
-        <h1 className="text-center text-4xl text-white">DarkMode in TailwindCSS v4</h1>
-       
-      </div>
-    </>
-  );
+function ScrollToTop() {
+  const location = useLocation()
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [location.pathname])
+  return null
 }
 
-export default App;
+export default function App() {
+  return (
+    <div className="min-h-screen bg-[#f6f8fc]">
+      <ScrollToTop />
+      <Navbar />
+      <main className="pt-24 pb-12">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/courses" element={<Courses />} />
+          <Route path="/results" element={<Results />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/enroll" element={<Enroll />} />
+        </Routes>
+      </main>
+      <Footer />
+      <WhatsAppButton />
+    </div>
+  )
+}
