@@ -3,19 +3,20 @@
   "auther": "Prince Maurya",
   "auther-email": "princemaurya8879@gmail.com",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
-    "react-router-dom": "^7.1.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
+    "react-router-dom": "^7.1.1",
+    "sweetalert2": "^11.26.4",
     "tailwindcss": "^4.1.11"
   },
   "devDependencies": {
