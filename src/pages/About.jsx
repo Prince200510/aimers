@@ -28,10 +28,11 @@ export default function About() {
       <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Faculty</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Faculty Connect</p>
             <h2 className="text-3xl font-bold text-slate-900">Experts who own outcomes</h2>
-            <p className="text-sm text-slate-600">IIT, AIIMS, and NIT alumni leading subject labs and mentoring cohorts.</p>
+            <p className="text-sm text-slate-600">IIT, AIIMS, and NIT alumni leading subject labs and mentoring cohorts with direct student support.</p>
           </div>
+          <Link to="/contact" className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">Book Free Counseling</Link>
         </div>
         <div className="mt-8 grid gap-6 md:grid-cols-4">
           {faculty.map((member) => (

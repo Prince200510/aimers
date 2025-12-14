@@ -6,7 +6,7 @@ export default function Contact() {
     <div className="space-y-14">
       <PageHero
         title="Visit Aimers Kandivali West"
-        subtitle="Speak with our counselors, experience our classrooms, and design your preparation roadmap."
+        subtitle="📍 1st Floor, 101-102, Neelamber, Above Maru Book Store, Mathura Das Road, Kandivali West, Mumbai - 400067. Speak with our counselors, experience our classrooms, and design your preparation roadmap."
         actions={
           <div className="flex flex-wrap gap-3 pt-3">
             <a href="https://wa.me/919876543210" className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-lg shadow-white/30">WhatsApp us</a>

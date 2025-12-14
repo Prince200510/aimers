@@ -51,6 +51,18 @@ export const courses = [
     tests: ['Unit tests with analytics', 'Quarterly cumulative reviews'],
     material: ['Illustrated concept books', 'Practice journals and drills'],
     brochure: '#'
+  },
+  {
+    id: 'mht-cet',
+    title: 'MHT-CET Ranker Series',
+    overview: 'Speed-accuracy sprint program aligned to MHT-CET with daily mixed practice.',
+    features: ['Speed drills and PYQs', 'CBT mocks mapped to CET pattern', 'Chem/Math/Physics crunch sheets'],
+    curriculum: ['Maths speed sets', 'Physics rapid concepts', 'Chemistry sprint modules'],
+    batches: ['Early morning Sprint', 'Evening Precision'],
+    sessions: ['Doubt desk daily', '1:1 mentor review'],
+    tests: ['Weekly CET mocks', 'Sectional speed tests'],
+    material: ['Pattern-aligned sheets', 'Flash revision decks'],
+    brochure: '#'
   }
 ];
 

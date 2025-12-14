@@ -107,6 +107,7 @@ export default function Enroll() {
                 <select required name="course" value={formData.course} onChange={handleInputChange} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-3 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20">
                   <option value="NEET">NEET</option>
                   <option value="JEE Main & Advanced">JEE Main & Advanced</option>
+                  <option value="MHT-CET">MHT-CET</option>
                   <option value="Foundation (8th–10th)">Foundation (8th–10th)</option>
                 </select>
               </label>
