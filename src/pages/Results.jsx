@@ -4,14 +4,7 @@ import { results, toppers } from '../data/content'
 export default function Results() {
   return (
     <div className="space-y-14">
-      <PageHero
-        title="Results built on discipline and analytics"
-        subtitle="Year after year, Aimers students secure AIR ranks across NEET and JEE through structured practice and mentor ownership."
-        actions={
-          <a href="#" className="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-lg shadow-white/30">Download results PDF</a>
-        }
-      />
-
+      <PageHero title="Results built on discipline and analytics" subtitle="Year after year, Aimers students secure AIR ranks across NEET and JEE through structured practice and mentor ownership." actions={   <a href="#" className="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-lg shadow-white/30">Download results PDF</a> } />
       <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="grid gap-6 md:grid-cols-4">
           {toppers.map((topper) => (

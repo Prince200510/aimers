@@ -5,11 +5,7 @@ import { advantages, faculty } from '../data/content'
 export default function About() {
   return (
     <div className="space-y-16">
-      <PageHero
-        title="Mission-driven coaching that feels premium"
-        subtitle="We blend deep subject expertise, disciplined schedules, and warm mentorship so every student gets rank-focused outcomes."
-      />
-
+      <PageHero title="Mission-driven coaching that feels premium" subtitle="We blend deep subject expertise, disciplined schedules, and warm mentorship so every student gets rank-focused outcomes." />
       <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="rounded-2xl bg-white p-8 shadow-lg shadow-primary/10 ring-1 ring-slate-100">
@@ -26,7 +22,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 lg:px-6">
+      {/* <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Faculty Connect</p>
@@ -46,7 +42,7 @@ export default function About() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="grid gap-8 lg:grid-cols-2">
@@ -64,11 +60,7 @@ export default function About() {
           <div className="grid gap-4 sm:grid-cols-2">
             {['/show1.jpg', '/show3.jpg', '/show5.jpg', '/show2.jpg'].map((imgUrl, idx) => (
               <div key={idx} className="aspect-[4/3] overflow-hidden rounded-2xl bg-slate-200">
-                <img
-                  src={imgUrl}
-                  alt="Infrastructure"
-                  className="h-full w-full object-cover"
-                />
+                <img src={imgUrl} alt="Infrastructure" className="h-full w-full object-cover" />
               </div>
             ))}
           </div>
