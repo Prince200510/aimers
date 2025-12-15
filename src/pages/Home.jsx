@@ -223,14 +223,7 @@ export default function Home() {
               <h3 className="text-2xl font-bold text-slate-900">View the Aimers society banner</h3>
               <p className="text-sm text-slate-600">Full-page banner highlighting Aimers IIT & Medical excellence.</p>
             </div>
-            <a
-              href="/Society_Banner.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5"
-            >
-              Open banner PDF
-            </a>
+            <a href="/Society_Banner.pdf" target="_blank" rel="noreferrer" className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">Open banner PDF</a>
           </div>
           <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 shadow-inner">
             <object data="/Society_Banner.pdf" type="application/pdf" className="h-[420px] w-full">

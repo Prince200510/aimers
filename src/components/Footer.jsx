@@ -25,7 +25,7 @@ export default function Footer() {
           <div className="space-y-3 text-sm">
             <h4 className="text-base font-semibold text-white">Contact & Address</h4>
             <p className="text-slate-300 font-medium">📍 1st Floor, 101-102, Neelamber, Above Maru Book Store, Mathura Das Road, Kandivali West, Mumbai - 400067</p>
-            <p className="text-slate-300">Phone: +91 98765 43210</p>
+            <p className="text-slate-300">Phone: +91 7770050008</p>
             <p className="text-slate-300">Email: admissions@aimers.in</p>
             <p className="text-slate-300">Hours: 8 AM – 8 PM</p>
           </div>

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import { advantages, faculty } from '../data/content'
 
@@ -61,10 +62,10 @@ export default function About() {
             </div>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="aspect-[4/3] overflow-hidden rounded-2xl bg-slate-200">
+            {['/show1.jpg', '/show3.jpg', '/show5.jpg', '/show2.jpg'].map((imgUrl, idx) => (
+              <div key={idx} className="aspect-[4/3] overflow-hidden rounded-2xl bg-slate-200">
                 <img
-                  src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1000&q=80"
+                  src={imgUrl}
                   alt="Infrastructure"
                   className="h-full w-full object-cover"
                 />

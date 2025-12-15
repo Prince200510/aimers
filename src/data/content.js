@@ -95,12 +95,12 @@ export const testimonials = [
 ];
 
 export const gallery = [
-  { category: 'Campus', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' },
-  { category: 'Events', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' },
-  { category: 'Classroom', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' },
-  { category: 'Labs', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' },
-  { category: 'Workshops', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' },
-  { category: 'Awards', url: 'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80' }
+  { category: 'Office Space', url: '/show1.jpg' },
+  { category: 'Office Space', url: '/show2.jpg' },
+  { category: 'Office Space', url: '/show3.jpg' },
+  { category: 'Classroom', url: '/show4.jpg' },
+  { category: 'Classroom', url: '/show5.jpg' },
+  { category: 'Uniform', url: '/show6.jpg' },
 ];
 
 export const results = [
