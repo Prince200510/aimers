@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import PageHero from '../components/PageHero'
-import Swal from 'sweetalert2';
+import Swal from 'sweetalert2'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const initialForm = {
   name: '',
@@ -16,6 +17,7 @@ const initialForm = {
 export default function Enroll() {
   const [formData, setFormData] = useState(initialForm)
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [formRef, formVisible] = useScrollAnimation({ threshold: 0.15 })
   
     const handleInputChange = (e) => {
       setFormData({
@@ -94,9 +96,9 @@ export default function Enroll() {
         subtitle="Fill the registration form and our counselors will confirm your batch, scholarships, and onboarding steps."
       />
 
-      <section className="mx-auto max-w-4xl px-4 lg:px-6">
-        <div className="rounded-3xl bg-white p-8 shadow-lg shadow-primary/10 ring-1 ring-slate-100">
-          <form className="space-y-4" onSubmit={handleSubmit}>
+      <section ref={formRef} className="mx-auto max-w-4xl px-4 lg:px-6">
+        <div className={`rounded-3xl bg-white p-8 shadow-lg shadow-primary/10 ring-1 ring-slate-100 hover-lift transition-all duration-1000 ${formVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+          <form className="space-y-4 animate-fadeInUp" onSubmit={handleSubmit}>
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm font-semibold text-slate-800">
                 Student Name
@@ -105,9 +107,9 @@ export default function Enroll() {
               <label className="text-sm font-semibold text-slate-800">
                 Course/Class
                 <select required name="course" value={formData.course} onChange={handleInputChange} className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-3 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20">
-                  <option value="NEET">NEET</option>
                   <option value="JEE Main & Advanced">JEE Main & Advanced</option>
                   <option value="MHT-CET">MHT-CET</option>
+                  <option value="NEET">NEET</option>
                   <option value="Foundation (8th–10th)">Foundation (8th–10th)</option>
                 </select>
               </label>

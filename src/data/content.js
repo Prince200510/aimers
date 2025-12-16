@@ -4,6 +4,7 @@ export const navLinks = [
   { href: '/courses', label: 'Courses' },
   { href: '/results', label: 'Results' },
   { href: '/gallery', label: 'Gallery' },
+  { href: '/scholarship', label: 'Scholarship' },
   { href: '/contact', label: 'Contact' },
   { href: '/enroll', label: 'Enroll' }
 ];
@@ -23,7 +24,7 @@ export const courses = [
     features: ['NCERT-first pedagogy', 'AI-driven test analytics', 'Rapid revision drills'],
     curriculum: ['Botany + Zoology mastery', 'Physical, Organic, Inorganic Chemistry', 'Conceptual Physics with experimentation'],
     batches: ['Weekday Accelerate', 'Weekend Elite'],
-    sessions: ['Daily doubt clinics', '1:1 mentor connects'],
+    sessions: ['Daily doubt clinics', '1:1 faculty connects'],
     tests: ['Fortnightly grand tests', 'Micro-assessments every week'],
     material: ['Hybrid digital + printed modules', 'Topic-wise flash guides'],
     brochure: '#'
@@ -35,7 +36,7 @@ export const courses = [
     features: ['Advanced problem labs', 'Concept-to-application bridges', 'Exam temperament training'],
     curriculum: ['Physics Olympiad style drills', 'Chemistry depth blocks', 'Mathematics multi-level sheets'],
     batches: ['Mainstream Ranker', 'Weekend Precision'],
-    sessions: ['Doubt pit-stops every day', 'Mentor review boards'],
+    sessions: ['Doubt pit-stops every day', 'Faculty review boards'],
     tests: ['Full-length CBT simulations', 'Advanced pattern test series'],
     material: ['Pattern-mapped sheets', 'Advanced archives and solutions'],
     brochure: '#'
@@ -59,7 +60,7 @@ export const courses = [
     features: ['Speed drills and PYQs', 'CBT mocks mapped to CET pattern', 'Chem/Math/Physics crunch sheets'],
     curriculum: ['Maths speed sets', 'Physics rapid concepts', 'Chemistry sprint modules'],
     batches: ['Early morning Sprint', 'Evening Precision'],
-    sessions: ['Doubt desk daily', '1:1 mentor review'],
+    sessions: ['Doubt desk daily', '1:1 faculty review'],
     tests: ['Weekly CET mocks', 'Sectional speed tests'],
     material: ['Pattern-aligned sheets', 'Flash revision decks'],
     brochure: '#'
@@ -68,7 +69,7 @@ export const courses = [
 
 export const faculty = [
   { name: 'Dr. Ananya Rao', role: 'Biology Head | Ex-AIIMS', image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Rohan Iyer', role: 'Physics Mentor | Ex-IITB', image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Rohan Iyer', role: 'Physics Specialist | Ex-IITB', image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80' },
   { name: 'Samar Kapoor', role: 'Chemistry Specialist | Ex-NIT', image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80' },
   { name: 'Meera Sethi', role: 'Mathematics Coach | M.Sc', image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80' }
 ];
@@ -77,14 +78,14 @@ export const testimonials = [
   {
     name: 'Aarav Sharma',
     role: 'AIR 56, JEE Advanced',
-    quote: 'Structured tests, rapid feedback, and mentor calls kept me on track. Aimers feels like a performance lab.',
+    quote: 'Structured tests, rapid feedback, and faculty calls kept me on track. Aimers feels like a performance lab.',
     highlight: 'Rank Focused'
   },
   {
     name: 'Tanya Mehta',
     role: '680/720, NEET 2024',
-    quote: 'Doubt clinics and concise theory decks made revision stress-free. Mentors were always reachable.',
-    highlight: 'Mentor Access'
+    quote: 'Doubt clinics and concise theory decks made revision stress-free. Faculty were always reachable.',
+    highlight: 'Faculty Access'
   },
   {
     name: 'Devansh Nair',
@@ -118,7 +119,7 @@ export const toppers = [
 ];
 
 export const advantages = [
-  { title: 'Mentor Ownership', text: 'Dedicated mentor pods track every student’s metrics weekly.' },
+  { title: 'Faculty Oversight', text: 'Dedicated faculty teams track every student\'s metrics weekly.' },
   { title: 'Precision Testing', text: 'CBT simulated labs mirror NEET and JEE patterns with analytics.' },
   { title: 'Concept Labs', text: 'STEM experiments, problem labs, and live demos across subjects.' },
   { title: 'Early Intervention', text: 'Risk flags and sprint plans issued the same day after each test.' },

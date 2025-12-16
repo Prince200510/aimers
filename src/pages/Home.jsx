@@ -29,7 +29,7 @@ export default function Home() {
                 </li>
                 <li className="flex items-start gap-2 animate-fadeInUp animate-delay-400">
                   <span className="mt-1.5 h-2 w-2 rounded-full bg-accent animate-pulse"></span>
-                  <span>One to One Counseling By Mentors</span>
+                  <span>One to One Counseling By Faculty</span>
                 </li>
                 <li className="flex items-start gap-2 animate-fadeInUp animate-delay-500">
                   <span className="mt-1.5 h-2 w-2 rounded-full bg-accent animate-pulse"></span>
@@ -67,7 +67,7 @@ export default function Home() {
             <h3 className="text-2xl font-bold text-slate-900">IITians and Doctors led faculty pool</h3>
             <p className="text-sm text-slate-600">Early batches, repeater focus, and daily DPP + doubt solving to lock in speed and accuracy.</p>
             <div className="grid gap-2 sm:grid-cols-2">
-              {["Early batches start soon","Special batches for NEET repeater","One-to-one counseling by mentors","Daily DPP and doubt solving"].map((item) => (
+              {["Early batches start soon","Special batches for NEET repeater","One-to-one counseling by faculty","Daily DPP and doubt solving"].map((item) => (
                 <div key={item} className="flex items-start gap-2 rounded-2xl bg-slate-50 p-3 ring-1 ring-slate-100">
                   <span className="mt-1 h-2 w-2 rounded-full bg-primary animate-pulse"></span>
                   <p className="text-sm font-semibold text-slate-800">{item}</p>
@@ -84,7 +84,7 @@ export default function Home() {
             <div className="space-y-4">
               <h4 className="text-lg font-semibold">Smart early promise</h4>
               <ul className="space-y-2 text-sm text-white/80">
-                <li>Coach NRF-ready achievers with mentor-led planning</li>
+                <li>Coach NRF-ready achievers with faculty-led planning</li>
                 <li>MHT-CET added for Maharashtra aspirants</li>
                 <li>Early batches with strict routines and analytics</li>
                 <li>Faculty panels plus student results and testimonials</li>
@@ -130,7 +130,7 @@ export default function Home() {
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Highlights</p>
               <h2 className="text-3xl font-bold text-slate-900">Faculty and learning experience</h2>
-              <p className="text-sm text-slate-600">Top mentors from IITs and AIIMS with curated pedagogy.</p>
+              <p className="text-sm text-slate-600">Top faculty from IITs and AIIMS with curated pedagogy.</p>
             </div>
             <Link to="/about" className="rounded-full border border-slate-200 px-5 py-3 text-sm font-semibold text-slate-900 transition hover:-translate-y-0.5">Meet the team</Link>
           </div>
@@ -154,7 +154,7 @@ export default function Home() {
             <div className="space-y-4">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Faculty Connect</p>
               <h3 className="text-3xl font-bold">Students Results Testimonial</h3>
-              <p className="text-base text-white/80">Our IITian and Doctor-led faculty directly mentor students to achieve top AIR ranks. Every topper story is backed by dedicated faculty guidance, daily doubt sessions, and personalized strategy.</p>
+              <p className="text-base text-white/80">Our IITian and Doctor-led faculty directly guide students to achieve top AIR ranks. Every topper story is backed by dedicated faculty guidance, daily doubt sessions, and personalized strategy.</p>
               <div className="grid gap-3 sm:grid-cols-2">
                 <div className="rounded-2xl bg-white/10 p-4 backdrop-blur">
                   <div className="text-2xl font-bold text-accent">1200+</div>
@@ -181,12 +181,12 @@ export default function Home() {
             <div className="space-y-4">
               <div className="rounded-2xl bg-white/10 p-5 backdrop-blur">
                 <p className="text-sm font-semibold text-accent">Student Success Story</p>
-                <p className="mt-2 text-base text-white/90">"Faculty mentorship transformed my prep. Daily doubt sessions with Dr. Ananya and personalized test feedback helped me secure AIR 56 in JEE Advanced."</p>
+                <p className="mt-2 text-base text-white/90">"Faculty guidance transformed my prep. Daily doubt sessions with Dr. Ananya and personalized test feedback helped me secure AIR 56 in JEE Advanced."</p>
                 <p className="mt-3 text-sm font-semibold text-white">- Aarav Sharma, AIR 56 JEE Advanced</p>
               </div>
               <div className="rounded-2xl bg-white/10 p-5 backdrop-blur">
                 <p className="text-sm font-semibold text-accent">Direct Faculty Support</p>
-                <p className="mt-2 text-sm text-white/80">Every batch is mentored by experienced IITians and AIIMS doctors who track progress weekly, conduct one-to-one counseling, and provide strategic guidance tailored to each student's learning curve.</p>
+                <p className="mt-2 text-sm text-white/80">Every batch is taught by experienced IITians and AIIMS doctors who track progress weekly, conduct one-to-one counseling, and provide strategic guidance tailored to each student's learning curve.</p>
               </div>
               <div className="rounded-2xl bg-accent/20 p-4 backdrop-blur ring-2 ring-accent/50">
                 <p className="text-sm font-semibold text-white">📍 Visit Us: 1st Floor, 101-102, Neelamber, Above Maru Book Store, Mathura Das Road, Kandivali West, Mumbai - 400067</p>
@@ -203,7 +203,7 @@ export default function Home() {
             <div className="flex flex-col gap-2">
               <p className="text-xs uppercase tracking-[0.2em] text-primary">Proof</p>
               <h2 className="text-3xl font-bold">Hear it from our toppers</h2>
-              <p className="text-sm text-white/70">Consistency, analytics, and mentor attention create results.</p>
+              <p className="text-sm text-white/70">Consistency, analytics, and faculty attention create results.</p>
             </div>
             <div className="mt-6">
               <TestimonialSlider />

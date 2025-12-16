@@ -10,6 +10,7 @@ import Results from './pages/Results'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import Enroll from './pages/Enroll'
+import Scholarship from './pages/Scholarship'
 
 function ScrollToTop() {
   const location = useLocation()
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/enroll" element={<Enroll />} />
+          <Route path="/scholarship" element={<Scholarship />} />
         </Routes>
       </main>
       <Footer />

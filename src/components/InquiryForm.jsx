@@ -62,9 +62,9 @@ export default function InquiryForm({ title = 'Quick Inquiry', cta = 'Submit Inq
 };
 
   return (
-    <div className="rounded-2xl bg-white p-6 shadow-lg shadow-primary/10">
-      <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
-      <form className="mt-4 space-y-3" onSubmit={handleSubmit}>
+    <div className="rounded-2xl bg-white p-6 shadow-lg shadow-primary/10 hover-lift transition-all duration-300">
+      <h3 className="text-lg font-semibold text-slate-900 animate-fadeInUp">{title}</h3>
+      <form className="mt-4 space-y-3 animate-fadeInUp animate-delay-200" onSubmit={handleSubmit}>
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="text-sm font-medium text-slate-700">
             Name
@@ -78,17 +78,13 @@ export default function InquiryForm({ title = 'Quick Inquiry', cta = 'Submit Inq
         <label className="text-sm font-medium text-slate-700">
           Course
           <select required name="course" value={formData.course} onChange={handleInputChange} className="mt-1 mb-2 w-full rounded-xl border border-slate-200 px-3 py-3 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20">
-            <option value="NEET">NEET</option>
             <option value="JEE Main & Advanced">JEE Main & Advanced</option>
             <option value="MHT-CET">MHT-CET</option>
+            <option value="NEET">NEET</option>
             <option value="Foundation (8th–10th)">Foundation (8th–10th)</option>
           </select>
         </label>
-        <button
-          type="submit"
-          disabled={isSubmitting}
-          className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed"
-        >
+        <button type="submit" disabled={isSubmitting} className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed">
           {isSubmitting ? 'Submitting...' : cta}
         </button>
       </form>
