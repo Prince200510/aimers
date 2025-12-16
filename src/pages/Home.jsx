@@ -124,7 +124,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section ref={facultyRef} className="bg-white py-16">
+      {/* <section ref={facultyRef} className="bg-white py-16">
         <div className="mx-auto max-w-6xl px-4 lg:px-6">
           <div className={`flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between transition-all duration-700 ${facultyVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
             <div>
@@ -146,7 +146,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className="rounded-3xl bg-gradient-to-br from-primary via-primary-dark to-slate-900 p-8 text-white shadow-xl shadow-primary/30">
@@ -215,7 +215,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section ref={bannerRef} className="mx-auto max-w-6xl px-4 lg:px-6">
+      {/* <section ref={bannerRef} className="mx-auto max-w-6xl px-4 lg:px-6">
         <div className={`rounded-3xl bg-white p-6 shadow-lg shadow-primary/10 ring-1 ring-slate-100 transition-all duration-1000 ${bannerVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
@@ -231,7 +231,7 @@ export default function Home() {
             </object>
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   )
 }

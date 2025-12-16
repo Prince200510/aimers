@@ -91,11 +91,7 @@ export default function Enroll() {
 
   return (
     <div className="space-y-14">
-      <PageHero
-        title="Secure your seat at Aimers"
-        subtitle="Fill the registration form and our counselors will confirm your batch, scholarships, and onboarding steps."
-      />
-
+      <PageHero title="Secure your seat at Aimers" subtitle="Fill the registration form and our counselors will confirm your batch, scholarships, and onboarding steps." />
       <section ref={formRef} className="mx-auto max-w-4xl px-4 lg:px-6">
         <div className={`rounded-3xl bg-white p-8 shadow-lg shadow-primary/10 ring-1 ring-slate-100 hover-lift transition-all duration-1000 ${formVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <form className="space-y-4 animate-fadeInUp" onSubmit={handleSubmit}>
@@ -138,13 +134,7 @@ export default function Enroll() {
                 <textarea required name="address" value={formData.address} onChange={handleInputChange} rows="3" className="mt-1 w-full rounded-xl border border-slate-200 px-3 py-3 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20"></textarea>
               </label>
             </div>
-            <button
-              type="submit"
-              disabled={isSubmitting}
-              className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed"
-            >
-              {isSubmitting ? 'Submitting...' : 'Submit registration'}
-            </button>
+            <button type="submit" disabled={isSubmitting} className="w-full rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed">{isSubmitting ? 'Submitting...' : 'Submit registration'}</button>
           </form>
         </div>
       </section>

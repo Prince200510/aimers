@@ -4,7 +4,7 @@ import Swal from 'sweetalert2';
 const initialForm = {
   name: '',
   phone_number: '',
-  course: 'NEET'
+  course: 'JEE Main & Advanced'
 }
 
 export default function InquiryForm({ title = 'Quick Inquiry', cta = 'Submit Inquiry' }) {

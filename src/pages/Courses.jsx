@@ -29,12 +29,7 @@ export default function Courses() {
                   <h3 className="text-2xl font-bold text-slate-900">{course.title}</h3>
                   <p className="text-sm text-slate-600">{course.overview}</p>
                 </div>
-                <a
-                  href={course.brochure}
-                  className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5"
-                >
-                  Download brochure
-                </a>
+                {/* <a href={course.brochure} className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">Download brochure</a> */}
               </div>
               <div className="mt-6 grid gap-6 md:grid-cols-3">
                 <div className="space-y-2">

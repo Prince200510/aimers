@@ -3,7 +3,7 @@
   "auther": "Prince Maurya",
   "auther-email": "princemaurya8879@gmail.com",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "scripts": {
     "dev": "vite --host",

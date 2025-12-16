@@ -1,6 +1,5 @@
 @import "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap";
 @import "tailwindcss";
-
 @theme {
     --font-sans: "Poppins", "Inter", system-ui, -apple-system, sans-serif;
     --color-primary: #1a73e8;
@@ -9,29 +8,23 @@
     --color-surface: #0b1224;
     --color-muted: #e8eef7;
 }
-
 * {
     font-family: var(--font-sans);
 }
-
 html {
     scroll-behavior: smooth;
 }
-
 body {
     background-color: #f6f8fc;
     color: #0a172e;
 }
-
 @keyframes floaty {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-10px); }
 }
-
 .animate-floaty {
     animation: floaty 6s ease-in-out infinite;
 }
-
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -42,12 +35,10 @@ body {
     transform: translateY(0);
   }
 }
-
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
 }
-
 @keyframes scaleIn {
   from {
     opacity: 0;
@@ -58,7 +49,6 @@ body {
     transform: scale(1);
   }
 }
-
 @keyframes slideInLeft {
   from {
     opacity: 0;
@@ -69,7 +59,6 @@ body {
     transform: translateX(0);
   }
 }
-
 @keyframes slideInRight {
   from {
     opacity: 0;
@@ -80,7 +69,6 @@ body {
     transform: translateX(0);
   }
 }
-
 @keyframes zoomIn {
   from {
     opacity: 0;
@@ -91,7 +79,6 @@ body {
     transform: scale(1);
   }
 }
-
 @keyframes rotateIn {
   from {
     opacity: 0;
@@ -102,7 +89,6 @@ body {
     transform: rotate(0) scale(1);
   }
 }
-
 @keyframes bounceIn {
   0% {
     opacity: 0;
@@ -119,7 +105,6 @@ body {
     transform: scale(1);
   }
 }
-
 @keyframes float {
   0%, 100% { 
     transform: translateY(0) translateX(0); 
@@ -134,7 +119,6 @@ body {
     transform: translateY(15px) translateX(5px);
   }
 }
-
 @keyframes shimmer {
   0% {
     background-position: -200% center;
@@ -143,7 +127,6 @@ body {
     background-position: 200% center;
   }
 }
-
 @keyframes fadeInDown {
   from {
     opacity: 0;
@@ -154,47 +137,36 @@ body {
     transform: translateY(0);
   }
 }
-
 .animate-fadeInUp {
   animation: fadeInUp 0.8s ease-out forwards;
 }
-
 .animate-fadeIn {
   animation: fadeIn 1s ease-out forwards;
 }
-
 .animate-scaleIn {
   animation: scaleIn 0.6s ease-out forwards;
 }
-
 .animate-slideInLeft {
   animation: slideInLeft 0.8s ease-out forwards;
 }
-
 .animate-slideInRight {
   animation: slideInRight 0.8s ease-out forwards;
 }
-
 .animate-zoomIn {
   animation: zoomIn 0.6s ease-out forwards;
 }
-
 .animate-rotateIn {
   animation: rotateIn 0.8s ease-out forwards;
 }
-
 .animate-bounceIn {
   animation: bounceIn 0.8s ease-out forwards;
 }
-
 .animate-float {
   animation: float 8s ease-in-out infinite;
 }
-
 .animate-fadeInDown {
   animation: fadeInDown 0.8s ease-out forwards;
 }
-
 .animate-delay-100 { animation-delay: 0.1s; }
 .animate-delay-200 { animation-delay: 0.2s; }
 .animate-delay-300 { animation-delay: 0.3s; }
@@ -205,20 +177,16 @@ body {
 .animate-delay-800 { animation-delay: 0.8s; }
 .animate-delay-900 { animation-delay: 0.9s; }
 .animate-delay-1000 { animation-delay: 1s; }
-
 .transition-transform {
   transition: transform 0.3s ease-in-out;
 }
-
 .hover-lift:hover {
   transform: translateY(-8px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 }
-
 .hover-scale:hover {
   transform: scale(1.05);
 }
-
 .hover-rotate:hover {
   transform: rotate(2deg) scale(1.02);
 }

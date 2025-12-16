@@ -19,29 +19,14 @@ export default function Navbar() {
         </Link>
         <nav className="hidden items-center gap-8 text-sm font-medium text-slate-700 lg:flex">
           {navLinks.map((link) => (
-            <NavLink
-              key={link.href}
-              to={link.href}
-              className={({ isActive }) =>
-                `transition-all duration-300 hover:text-primary hover:-translate-y-0.5 hover:scale-105 ${isActive ? 'text-primary' : ''}`
-              }
-            >
-              {link.label}
-            </NavLink>
+            <NavLink key={link.href} to={link.href} className={({ isActive }) =>   `transition-all duration-300 hover:text-primary hover:-translate-y-0.5 hover:scale-105 ${isActive ? 'text-primary' : ''}` }>{link.label}</NavLink>
           ))}
         </nav>
         <div className="hidden items-center gap-4 lg:flex">
-          <Link to="/contact" className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-primary shadow-sm ring-1 ring-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:scale-105 whitespace-nowrap">
-            Book Counseling
-          </Link>
-          <Link to="/enroll" className="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:scale-105 animate-pulse whitespace-nowrap">
-            Enroll Now
-          </Link>
+          <Link to="/contact" className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-primary shadow-sm ring-1 ring-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:scale-105 whitespace-nowrap">Book Counseling</Link>
+          <Link to="/enroll" className="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:scale-105 animate-pulse whitespace-nowrap">Enroll Now</Link>
         </div>
-        <button
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 lg:hidden"
-          onClick={() => setOpen(!open)}
-        >
+        <button className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 lg:hidden" onClick={() => setOpen(!open)}>
           <span className="sr-only">Toggle navigation</span>
           <div className="space-y-1.5">
             <div className={`h-0.5 w-6 bg-slate-900 transition ${open ? 'translate-y-2 rotate-45' : ''}`}></div>
@@ -54,24 +39,11 @@ export default function Navbar() {
         <div className="border-t border-slate-200 bg-white lg:hidden">
           <div className="mx-auto flex max-w-6xl flex-col px-4 py-4 space-y-3">
             {navLinks.map((link) => (
-              <NavLink
-                key={link.href}
-                to={link.href}
-                className={({ isActive }) =>
-                  `py-2 text-sm font-semibold text-slate-800 ${isActive ? 'text-primary' : ''}`
-                }
-                onClick={() => setOpen(false)}
-              >
-                {link.label}
-              </NavLink>
+              <NavLink key={link.href} to={link.href} className={({ isActive }) =>   `py-2 text-sm font-semibold text-slate-800 ${isActive ? 'text-primary' : ''}` } onClick={() => setOpen(false)}>{link.label}</NavLink>
             ))}
             <div className="grid grid-cols-2 gap-3 pt-2">
-              <Link to="/contact" className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm ring-1 ring-primary/20 text-center">
-                Counseling
-              </Link>
-              <Link to="/enroll" className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-primary/30 text-center">
-                Enroll
-              </Link>
+              <Link to="/contact" className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-sm ring-1 ring-primary/20 text-center">Counseling</Link>
+              <Link to="/enroll" className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-primary/30 text-center">Enroll</Link>
             </div>
           </div>
         </div>

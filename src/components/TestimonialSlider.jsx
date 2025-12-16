@@ -22,11 +22,7 @@ export default function TestimonialSlider() {
       </div>
       <div className="mt-6 flex items-center gap-2">
         {testimonials.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => setIndex(i)}
-            className={`h-2.5 w-8 rounded-full transition-all duration-300 hover:scale-125 ${index === i ? 'bg-primary' : 'bg-slate-200'}`}
-          ></button>
+          <button key={i} onClick={() => setIndex(i)} className={`h-2.5 w-8 rounded-full transition-all duration-300 hover:scale-125 ${index === i ? 'bg-primary' : 'bg-slate-200'}`}></button>
         ))}
       </div>
     </div>
