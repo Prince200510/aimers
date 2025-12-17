@@ -19,7 +19,7 @@ export default function Home() {
         <div className="relative mx-auto flex max-w-6xl flex-col gap-12 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl space-y-6">
             {/* <p className="text-xs uppercase tracking-[0.3em] text-white/60">Aimers IIT & Medical</p> */}
-            <h1 className="text-4xl font-bold leading-tight sm:text-5xl animate-fadeInUp">Start Early & Succeed Smartly<br /><span className="text-accent">BEST FACULTY SPOOK OF MUMBAI</span></h1>
+            <h1 className="text-4xl font-bold leading-tight sm:text-5xl animate-fadeInUp">Start Early & Succeed Smartly<br /><span className="text-accent">BEST FACULTY POOL OF MUMBAI</span></h1>
             <p className="text-lg text-white/80 animate-fadeInUp animate-delay-200">IITians & Doctors led comprehensive coaching for NEET, JEE, MHT-CET and Foundation classes with proven results.</p>
             <div className="space-y-3">
               <ul className="space-y-2 text-base text-white/90">
@@ -75,7 +75,7 @@ export default function Home() {
               ))}
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link to="/courses" className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">See MHT-CET, NEET, JEE tracks</Link>
+              <Link to="/courses" className="rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">See JEE, MHT-CET, NEET tracks</Link>
               <Link to="/enroll" className="rounded-full border border-primary px-4 py-2 text-sm font-semibold text-primary transition hover:-translate-y-0.5">Early batch enrollment</Link>
             </div>
           </div>
@@ -99,7 +99,7 @@ export default function Home() {
         <div className={`flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between transition-all duration-700 ${coursesVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Courses</p>
-            <h2 className="text-3xl font-bold text-slate-900">Purpose-built for NEET, JEE, and Foundation</h2>
+            <h2 className="text-3xl font-bold text-slate-900">Purpose-built for JEE, MHT-CET, NEET and Foundation</h2>
             <p className="text-sm text-slate-600">Structured journeys with analytics, doubt care, and hybrid study material.</p>
           </div>
           <Link to="/courses" className="rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:-translate-y-0.5">View all courses</Link>
@@ -190,7 +190,7 @@ export default function Home() {
               </div>
               <div className="rounded-2xl bg-accent/20 p-4 backdrop-blur ring-2 ring-accent/50">
                 <p className="text-sm font-semibold text-white">📍 Visit Us: 1st Floor, 101-102, Neelamber, Above Maru Book Store, Mathura Das Road, Kandivali West, Mumbai - 400067</p>
-                <p className="mt-2 text-sm text-white/90">📞 +91 98765 43210 | ✉️ admissions@aimers.in</p>
+                <p className="mt-2 text-sm text-white/90">📞 +91 77700 50008 | ✉️ admissions@aimers.in</p>
               </div>
             </div>
           </div>

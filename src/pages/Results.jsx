@@ -8,17 +8,19 @@ export default function Results() {
 
   return (
     <div className="space-y-14">
-      <PageHero title="Results built on discipline and analytics" subtitle="Year after year, Aimers students secure AIR ranks across NEET and JEE through structured practice and faculty guidance." actions={   <a href="#" className="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-lg shadow-white/30">Download results PDF</a> } />
-      <section ref={toppersRef} className="mx-auto max-w-6xl px-4 lg:px-6">
-        <div className={`grid gap-6 md:grid-cols-4 transition-all duration-1000 ${toppersVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+      <PageHero title="Results built on discipline and analytics" subtitle="Year after year, Aimers students secure AIR ranks across NEET and JEE through structured practice and faculty guidance." actions={   <a href="./public/Society_Banner.pdf" className="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-primary shadow-lg shadow-white/30">Download results PDF</a> } />
+      <section ref={toppersRef} className="mx-auto max-w-5xl px-4 lg:px-6">
+        <div className={`grid gap-5 grid-cols-2 md:grid-cols-4 transition-all duration-1000 ${toppersVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           {toppers.map((topper, idx) => (
-            <div key={topper.name} className={`rounded-2xl bg-white p-4 shadow-lg shadow-primary/10 ring-1 ring-slate-100 hover-lift transition-all duration-300 animate-bounceIn animate-delay-${idx * 100}`}>
-              <div className="aspect-square overflow-hidden rounded-xl bg-slate-200">
-                <img src={topper.photo} alt={topper.name} className="h-full w-full object-cover" />
+            <div key={topper.name} className={`group rounded-xl bg-white overflow-hidden shadow-lg shadow-primary/10 ring-1 ring-slate-100 hover:shadow-xl hover:ring-primary/20 hover:-translate-y-1 transition-all duration-300 animate-bounceIn animate-delay-${idx * 100}`}>
+              <div className="aspect-[1/1] overflow-hidden bg-slate-200">
+                <img src={topper.photo} alt={topper.name} className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-300" />
               </div>
-              <h4 className="mt-3 text-base font-semibold text-slate-900">{topper.name}</h4>
-              <p className="text-sm text-primary">{topper.rank}</p>
-              <p className="text-xs text-slate-500">{topper.score}</p>
+              <div className="p-2.5 text-center space-y-0.5">
+                <h4 className="text-sm font-bold text-slate-900 leading-tight">{topper.name}</h4>
+                <p className="text-sm font-semibold text-primary">{topper.rank}</p>
+                <p className="text-xs text-slate-600">{topper.score}</p>
+              </div>
             </div>
           ))}
         </div>

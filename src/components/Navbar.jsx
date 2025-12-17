@@ -8,13 +8,14 @@ export default function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200 animate-fadeInDown">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 py-4 lg:px-8">
-        <Link to="/" className="flex items-center gap-3 text-lg font-semibold text-primary transition-transform duration-300 hover:scale-105">
-          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white ring-1 ring-primary/30 shadow-sm overflow-hidden transition-transform duration-300 hover:rotate-12">
-            <img src="/Aimer Logo.png" alt="Aimers logo" className="h-10 w-10 object-contain" />
+        <Link to="/" className="group flex items-center gap-3.5 transition-all duration-300">
+          <div className="relative flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-dark overflow-hidden transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-primary/20 group-hover:shadow-xl group-hover:shadow-primary/40">
+            <div className="absolute inset-0 bg-white/10 group-hover:bg-white/20 transition-all duration-300"></div>
+            <img src="/Aimer Logo.png" alt="Aimers logo" className="relative h-9 w-9 object-contain brightness-0 invert" />
           </div>
-          <div>
-            <div className="leading-tight text-slate-900">Aimers IIT & Medical</div>
-            <p className="text-xs text-slate-500">Kandivali West</p>
+          <div className="animate-textSlideIn">
+            <div className="text-base font-bold text-slate-900 group-hover:text-primary transition-all duration-300 tracking-tight">Aimers IIT & Medical</div>
+            <p className="text-[11px] font-medium text-slate-500 group-hover:text-primary/70 transition-all duration-300 tracking-wide uppercase">Kandivali West</p>
           </div>
         </Link>
         <nav className="hidden items-center gap-8 text-sm font-medium text-slate-700 lg:flex">

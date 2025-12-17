@@ -1,3 +1,5 @@
+import shivaPhoto from '../assets/student_result/1.png';
+
 export const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
@@ -18,18 +20,6 @@ export const stats = [
 
 export const courses = [
   {
-    id: 'neet',
-    title: 'NEET Achievers Program',
-    overview: 'Comprehensive NEET preparation with integrated test and doubt ecosystems.',
-    features: ['NCERT-first pedagogy', 'AI-driven test analytics', 'Rapid revision drills'],
-    curriculum: ['Botany + Zoology mastery', 'Physical, Organic, Inorganic Chemistry', 'Conceptual Physics with experimentation'],
-    batches: ['Weekday Accelerate', 'Weekend Elite'],
-    sessions: ['Daily doubt clinics', '1:1 faculty connects'],
-    tests: ['Fortnightly grand tests', 'Micro-assessments every week'],
-    material: ['Hybrid digital + printed modules', 'Topic-wise flash guides'],
-    brochure: '#'
-  },
-  {
     id: 'jee',
     title: 'JEE Main & Advanced',
     overview: 'Rank-focused program aligned to advanced problem solving and speed accuracy.',
@@ -39,6 +29,30 @@ export const courses = [
     sessions: ['Doubt pit-stops every day', 'Faculty review boards'],
     tests: ['Full-length CBT simulations', 'Advanced pattern test series'],
     material: ['Pattern-mapped sheets', 'Advanced archives and solutions'],
+    brochure: '#'
+  },
+  {
+    id: 'mht-cet',
+    title: 'MHT-CET',
+    overview: 'Speed-accuracy sprint program aligned to MHT-CET with daily mixed practice.',
+    features: ['Speed drills and PYQs', 'CBT mocks mapped to CET pattern', 'Chem/Math/Physics crunch sheets'],
+    curriculum: ['Maths speed sets', 'Physics rapid concepts', 'Chemistry sprint modules'],
+    batches: ['Early morning Sprint', 'Evening Precision'],
+    sessions: ['Doubt desk daily', '1:1 faculty review'],
+    tests: ['Weekly CET mocks', 'Sectional speed tests'],
+    material: ['Pattern-aligned sheets', 'Flash revision decks'],
+    brochure: '#'
+  },
+  {
+    id: 'neet',
+    title: 'NEET Achievers Program',
+    overview: 'Comprehensive NEET preparation with integrated test and doubt ecosystems.',
+    features: ['NCERT-first pedagogy', 'AI-driven test analytics', 'Rapid revision drills'],
+    curriculum: ['Botany + Zoology mastery', 'Physical, Organic, Inorganic Chemistry', 'Conceptual Physics with experimentation'],
+    batches: ['Weekday Accelerate', 'Weekend Elite'],
+    sessions: ['Daily doubt clinics', '1:1 faculty connects'],
+    tests: ['Fortnightly grand tests', 'Micro-assessments every week'],
+    material: ['Hybrid digital + printed modules', 'Topic-wise flash guides'],
     brochure: '#'
   },
   {
@@ -53,18 +67,6 @@ export const courses = [
     material: ['Illustrated concept books', 'Practice journals and drills'],
     brochure: '#'
   },
-  {
-    id: 'mht-cet',
-    title: 'MHT-CET Ranker Series',
-    overview: 'Speed-accuracy sprint program aligned to MHT-CET with daily mixed practice.',
-    features: ['Speed drills and PYQs', 'CBT mocks mapped to CET pattern', 'Chem/Math/Physics crunch sheets'],
-    curriculum: ['Maths speed sets', 'Physics rapid concepts', 'Chemistry sprint modules'],
-    batches: ['Early morning Sprint', 'Evening Precision'],
-    sessions: ['Doubt desk daily', '1:1 faculty review'],
-    tests: ['Weekly CET mocks', 'Sectional speed tests'],
-    material: ['Pattern-aligned sheets', 'Flash revision decks'],
-    brochure: '#'
-  }
 ];
 
 export const faculty = [
@@ -112,10 +114,23 @@ export const results = [
 ];
 
 export const toppers = [
-  { name: 'Aanya Kulkarni', rank: 'AIR 23', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Kabir Malhotra', rank: 'AIR 56', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Ritvika Sen', rank: '680/720', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Dhruv Menon', rank: 'AIR 112', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' }
+  { name: 'Shiva pandey', rank: 'AIR 285', score: 'JEE Advanced', photo: shivaPhoto },
+  { name: 'Tanuj Kumar', rank: 'AIR 289', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Arun Kumar', rank: 'AIR 925', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Harshit Deora', rank: 'AIR 5665', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Arun Kumar', rank: '99.82 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Tanuj Kumar', rank: '99.72 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Chetan Kumar', rank: '99.70 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Anish Yadav', rank: '99.62 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Shiva Pandey', rank: '99.42 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Karan Singh', rank: '99.17 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Nikhil Yadav', rank: '99.10 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Anurag Dhakar', rank: '99.05 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Rohit Pawar', rank: '98.71 %ILE', score: 'MHT-CET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Sahil Rathod', rank: 'MBBS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Riya Mishra', rank: 'MBBS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Krisha Shah', rank: 'BDS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+
 ];
 
 export const advantages = [
