@@ -12,14 +12,18 @@ export default function Results() {
       <section ref={toppersRef} className="mx-auto max-w-5xl px-4 lg:px-6">
         <div className={`grid gap-5 grid-cols-2 md:grid-cols-4 transition-all duration-1000 ${toppersVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           {toppers.map((topper, idx) => (
-            <div key={topper.name} className={`group rounded-xl bg-white overflow-hidden shadow-lg shadow-primary/10 ring-1 ring-slate-100 hover:shadow-xl hover:ring-primary/20 hover:-translate-y-1 transition-all duration-300 animate-bounceIn animate-delay-${idx * 100}`}>
-              <div className="aspect-[1/1] overflow-hidden bg-slate-200">
-                <img src={topper.photo} alt={topper.name} className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-300" />
+            <div key={topper.name} className={`group relative rounded-2xl bg-white overflow-hidden shadow-md hover:shadow-2xl ring-2 ring-primary/10 hover:ring-primary/30 hover:-translate-y-2 transition-all duration-300 animate-bounceIn animate-delay-${idx * 100}`}>
+              <div className="h-52 overflow-hidden bg-gradient-to-br from-primary/5 via-white to-accent/5 relative">
+                <img src={topper.photo} alt={topper.name} className="h-full w-full object-cover object-[center_20%] group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>
-              <div className="p-2.5 text-center space-y-0.5">
-                <h4 className="text-sm font-bold text-slate-900 leading-tight">{topper.name}</h4>
-                <p className="text-sm font-semibold text-primary">{topper.rank}</p>
-                <p className="text-xs text-slate-600">{topper.score}</p>
+              <div className="p-4 text-center space-y-1.5 bg-gradient-to-b from-white to-slate-50">
+                <h4 className="text-base font-bold text-slate-900 leading-tight">{topper.name}</h4>
+                <p className="text-lg font-extrabold text-primary bg-primary/5 px-3 py-1 rounded-full inline-block">{topper.rank}</p>
+                <p className="text-xs text-slate-600 font-semibold uppercase tracking-wide">{topper.score}</p>
+              </div>
+              <div className="absolute top-3 right-3 bg-primary/90 backdrop-blur-sm text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                ⭐ Topper
               </div>
             </div>
           ))}

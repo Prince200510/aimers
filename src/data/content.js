@@ -1,4 +1,16 @@
-import shivaPhoto from '../assets/student_result/1.png';
+import shivaPhoto from '../assets/student_result/1.jpg';
+import TanujPhoto from '../assets/student_result/2.jpg';
+import ArunPhoto from '../assets/student_result/3.jpg';
+import HarshitPhoto from '../assets/student_result/4.jpg';
+import ChetanPhoto from '../assets/student_result/5.jpg';
+import AnishPhoto from '../assets/student_result/6.jpg';
+import KaranPhoto from '../assets/student_result/7.jpg';
+import NikhilPhoto from '../assets/student_result/8.jpg';
+import AnuragPhoto from '../assets/student_result/9.jpg';
+import RohitPhoto from '../assets/student_result/10.jpg';
+import SahilPhoto from '../assets/student_result/11.jpg';
+import RiyaPhoto from '../assets/student_result/12.jpg';
+import KrishaPhoto from '../assets/student_result/13.jpg';
 
 export const navLinks = [
   { href: '/', label: 'Home' },
@@ -115,21 +127,21 @@ export const results = [
 
 export const toppers = [
   { name: 'Shiva pandey', rank: 'AIR 285', score: 'JEE Advanced', photo: shivaPhoto },
-  { name: 'Tanuj Kumar', rank: 'AIR 289', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Arun Kumar', rank: 'AIR 925', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Harshit Deora', rank: 'AIR 5665', score: 'JEE Advanced', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Arun Kumar', rank: '99.82 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Tanuj Kumar', rank: '99.72 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Chetan Kumar', rank: '99.70 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Anish Yadav', rank: '99.62 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Shiva Pandey', rank: '99.42 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Karan Singh', rank: '99.17 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Nikhil Yadav', rank: '99.10 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Anurag Dhakar', rank: '99.05 %ILE', score: 'JEE Main', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Rohit Pawar', rank: '98.71 %ILE', score: 'MHT-CET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Sahil Rathod', rank: 'MBBS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Riya Mishra', rank: 'MBBS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
-  { name: 'Krisha Shah', rank: 'BDS', score: 'NEET', photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Tanuj Kumar', rank: 'AIR 289', score: 'JEE Advanced', photo: TanujPhoto },
+  { name: 'Arun Kumar', rank: 'AIR 925', score: 'JEE Advanced', photo: ArunPhoto },
+  { name: 'Harshit Deora', rank: 'AIR 5665', score: 'JEE Advanced', photo: HarshitPhoto },
+  { name: 'Arun Kumar', rank: '99.82 %ILE', score: 'JEE Main', photo: ArunPhoto },
+  { name: 'Tanuj Kumar', rank: '99.72 %ILE', score: 'JEE Main', photo: TanujPhoto },
+  { name: 'Chetan Kumar', rank: '99.70 %ILE', score: 'JEE Main', photo: ChetanPhoto },
+  { name: 'Anish Yadav', rank: '99.62 %ILE', score: 'JEE Main', photo: AnishPhoto },
+  { name: 'Shiva Pandey', rank: '99.42 %ILE', score: 'JEE Main', photo: shivaPhoto },
+  { name: 'Karan Singh', rank: '99.17 %ILE', score: 'JEE Main', photo: KaranPhoto },
+  { name: 'Nikhil Yadav', rank: '99.10 %ILE', score: 'JEE Main', photo: NikhilPhoto },
+  { name: 'Anurag Dhakar', rank: '99.05 %ILE', score: 'JEE Main', photo: AnuragPhoto },
+  { name: 'Rohit Pawar', rank: '98.71 %ILE', score: 'MHT-CET', photo: RohitPhoto },
+  { name: 'Sahil Rathod', rank: 'MBBS', score: 'NEET', photo: SahilPhoto },
+  { name: 'Riya Mishra', rank: 'MBBS', score: 'NEET', photo: RiyaPhoto },
+  { name: 'Krisha Shah', rank: 'BDS', score: 'NEET', photo: KrishaPhoto },
 
 ];
 
