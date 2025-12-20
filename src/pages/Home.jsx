@@ -29,11 +29,11 @@ export default function Home() {
                 </li>
                 <li className="flex items-start gap-2 animate-fadeInUp animate-delay-400">
                   <span className="mt-1.5 h-2 w-2 rounded-full bg-accent animate-pulse"></span>
-                  <span>One to One Counseling By Faculty</span>
+                  <span>Up to 100 percent scholarship opportunities </span>
                 </li>
                 <li className="flex items-start gap-2 animate-fadeInUp animate-delay-500">
                   <span className="mt-1.5 h-2 w-2 rounded-full bg-accent animate-pulse"></span>
-                  <span>Special Batches For NEET Repeater</span>
+                  <span>Avail early admission benefits</span>
                 </li>
                 <li className="flex items-start gap-2 animate-fadeInUp animate-delay-600">
                   <span className="mt-1.5 h-2 w-2 rounded-full bg-accent animate-pulse"></span>

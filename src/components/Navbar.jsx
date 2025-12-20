@@ -9,12 +9,12 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200 animate-fadeInDown">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 py-4 lg:px-8">
         <Link to="/" className="group flex items-center gap-3.5 transition-all duration-300">
-          <div className="relative flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary-dark overflow-hidden transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-primary/20 group-hover:shadow-xl group-hover:shadow-primary/40">
+          <div className="relative flex h-14 w-14 items-center justify-center rounded-xl bg-white overflow-hidden transition-all duration-300 group-hover:scale-110 group-hover:rotate-3" style={{animation: 'pulseGlow 4s ease-in-out infinite'}}>
             <div className="absolute inset-0 bg-white/10 group-hover:bg-white/20 transition-all duration-300"></div>
-            <img src="/Aimer Logo.png" alt="Aimers logo" className="relative h-9 w-9 object-contain brightness-0 invert" />
+            <img src="/Aimer Logo.png" alt="Aimers logo" className="relative h-9 w-9 object-contain" style={{animation: 'logoGlow 3.5s ease-in-out infinite'}} />
           </div>
           <div className="animate-textSlideIn">
-            <div className="text-base font-bold text-slate-900 group-hover:text-primary transition-all duration-300 tracking-tight">Aimers IIT & Medical</div>
+            <div className="text-base font-bold tracking-tight" style={{background: 'linear-gradient(90deg, #1a73e8, #f7931e, #1a73e8)', backgroundSize: '200% auto', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', animation: 'textGradient 3s ease-in-out infinite'}}>Aimers IIT & Medical</div>
             <p className="text-[11px] font-medium text-slate-500 group-hover:text-primary/70 transition-all duration-300 tracking-wide uppercase">Kandivali West</p>
           </div>
         </Link>

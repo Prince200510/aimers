@@ -142,7 +142,6 @@ export const toppers = [
   { name: 'Sahil Rathod', rank: 'MBBS', score: 'NEET', photo: SahilPhoto },
   { name: 'Riya Mishra', rank: 'MBBS', score: 'NEET', photo: RiyaPhoto },
   { name: 'Krisha Shah', rank: 'BDS', score: 'NEET', photo: KrishaPhoto },
-
 ];
 
 export const advantages = [
