@@ -152,23 +152,27 @@ body {
 @keyframes logoGlow {
   0% {
     filter: brightness(1) drop-shadow(0 0 0px rgba(26, 115, 232, 0));
-    transform: scale(1);
-  }
-  25% {
-    filter: brightness(1.3) drop-shadow(0 0 20px rgba(26, 115, 232, 0.6));
-    transform: scale(1.15) rotate(5deg);
   }
   50% {
-    filter: brightness(1.5) drop-shadow(0 0 30px rgba(26, 115, 232, 0.8));
-    transform: scale(1.2) rotate(-5deg);
-  }
-  75% {
-    filter: brightness(1.3) drop-shadow(0 0 20px rgba(26, 115, 232, 0.6));
-    transform: scale(1.15) rotate(5deg);
+    filter: brightness(1.2) drop-shadow(0 0 15px rgba(26, 115, 232, 0.5));
   }
   100% {
     filter: brightness(1) drop-shadow(0 0 0px rgba(26, 115, 232, 0));
-    transform: scale(1);
+  }
+}
+
+@keyframes capSlide {
+  0% {
+    transform: translateX(-3px);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateX(3px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-3px);
+    opacity: 0.7;
   }
 }
 
